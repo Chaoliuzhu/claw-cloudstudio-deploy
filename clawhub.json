@@ -1,0 +1,44 @@
+{
+  "name": "claw-cloudstudio-deploy",
+  "version": "1.0.0",
+  "description": "CloudStudio 静态网页部署 SKILL · 一键将本地静态网站部署到云端沙箱，生成公网分享链接。适用：HTML报告、BI看板、AI简报、PPT转网页。WorkBuddy 内置工具封装。",
+  "homepage": "https://github.com/Chaoliuzhu/claw-cloudstudio-deploy",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Chaoliuzhu/claw-cloudstudio-deploy.git"
+  },
+  "issues": "https://github.com/Chaoliuzhu/claw-cloudstudio-deploy/issues",
+  "license": "MIT",
+  "triggers": [
+    "部署",
+    "预览",
+    "发布静态网页",
+    "CloudStudio",
+    "生成分享链接",
+    "HTML部署",
+    "静态网页上线",
+    "deploy",
+    "cloud deploy",
+    "分享链接"
+  ],
+  "tags": [
+    "CloudStudio",
+    "静态部署",
+    "HTML",
+    "分享链接",
+    "WorkBuddy工具",
+    "德胧工具"
+  ],
+  "dependencies": {},
+  "author": "Claw",
+  "capabilities": [
+    "workbuddy_cloudstudio_deploy"
+  ],
+  "useCases": [
+    "竞品价格监控报告云端化",
+    "BI财务看板分享",
+    "AI简报HTML页面上线",
+    "PPT转网页分享",
+    "HTML邮件模板调试"
+  ]
+}
